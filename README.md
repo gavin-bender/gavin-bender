@@ -8,7 +8,7 @@ My first coding projects were [Roblox games](https://gbender.com/experiences/rob
 
 Feel free to reach out! Either on LinkedIn, or through Email.
 
-**🔭 A few things I've been workng on**
+**🔭 A few things I've been working on**
 - Autonomous flight stack for [M-AST](https://gbender.com/experiences/mast)
 - A better MacOS Window Manager
 - Efficient workout program generation
