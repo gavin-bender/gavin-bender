@@ -8,9 +8,14 @@ My first coding projects were [Roblox games](https://gbender.com/experiences/rob
 
 Feel free to reach out! Either on LinkedIn, or through Email.
 
-**Fun Facts**
-- I've studied two martial arts
-- I don't drink coffee or tea
+**🔭 A few things I've been workng on**
+- Autonomous flight stack for [M-AST](https://gbender.com/experiences/mast)
+- A better MacOS Window Manager
+- Efficient workout program generation
+
+**⚡ Fun Facts**
+- I have a black belt in Korean Tang Soo Do
+- I don't like coffee or tea
 - My favorite weather is rainy weather 🌧️
 - **Hobbies:** Taekwondo, Graphic Design, Mechanical Keyboards, MMO Games
 <!--
